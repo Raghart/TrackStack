@@ -35,6 +35,7 @@ if (existsSync('.env')) process.loadEnvFile();
         ? { ssl: databaseSslOptions }
         : {},
       autoLoadModels: true,
+      pool: { max: 3 },
       synchronize: false,
       logging: false,
     }),
