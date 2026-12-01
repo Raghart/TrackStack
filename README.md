@@ -8,7 +8,7 @@ Do you want to find a new **banger**? TrackStack is an **AI-powered music recomm
 🔗 **[Live Project](https://trackstack-c9rh.onrender.com/)**
 
 <p align="center">
-    <img src="./assets/TrackStack.png" alt="TrackStack landing page" />
+    <img src="./assets/trackStack.gif" alt="TrackStack landing page" />
 </p>
 
 ---
